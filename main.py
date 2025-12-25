@@ -1,8 +1,8 @@
 import requests
 from send_email import send_email
 topic="tesla"
-api_key="e1ace739fb7c480f8e2ecabbf559a823"
-url=f"https://newsapi.org/v2/everything?q={topic}&from=2025-11-25&sortBy=publishedAt&apiKey=e1ace739fb7c480f8e2ecabbf559a823&language=en"
+api_key="your api key from news api"
+url=f"https://newsapi.org/v2/everything?q={topic}&from=2025-11-25&sortBy=publishedAt&apiKey={api_key}&language=en"
 request=requests.get(url)
 content=request.json()
 body=""
